@@ -1,8 +1,8 @@
 {
   "versionName": "1.14.1",
-  "versionCode": 1145,
-  "releasedAt": "2026-11-23T07:39:27Z",
-  "releaseUrl": "https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/tag/v1.14.1-sit.1145",
-  "mac": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/download/v1.14.1-sit.1145/Sit.GruChat-1.14.1.dmg","size":273730091},
-  "windows": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/download/v1.14.1-sit.1145/Sit.GruChat-1.14.1145.msi","size":269496320}
+  "versionCode": 1190,
+  "releasedAt": "2026-12-14T14:30:19Z",
+  "releaseUrl": "https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/tag/v1.14.1-sit.1190",
+  "mac": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/download/v1.14.1-sit.1190/Sit.GruChat-1.14.1.dmg","size":281249305},
+  "windows": {"url":"https://github.com/team-gruchat/gruchat-app-desktop-sit-release/releases/download/v1.14.1-sit.1190/Sit.GruChat-1.14.1190.msi","size":286900224}
 }
